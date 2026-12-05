@@ -22,7 +22,7 @@
             bindings = <
             &kp Q  &kp W      &kp F      &kp P          &kp B              &kp J      &kp L      &kp U      &kp Y      &kp SEMICOLON
             &kp A  &kp LG(R)  &kp LC(S)  &kp LS(T)      &kp G              &kp M      &kp RS(N)  &kp RC(E)  &kp RA(I)  &kp O
-&kp ESCAPE  &kp Z  &kp X      &kp C      &kp D          &kp V              &kp K      &kp H      &kp COMMA  &kp DOT    &kp FSLH       &kp DELETE
+&kp ESCAPE  &kp Z  &kp X      &kp C      &kp D          &kp V              &kp K      &kp H      &kp COMMA  &kp DOT    &kp FSLH       &kp SINGLE_QUOTE
                               &kp LGUI   &kp BACKSPACE  &kp PRINTSCREEN    &kp ENTER  &kp SPACE  &tog 1
             >;
         };
