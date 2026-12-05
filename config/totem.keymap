@@ -20,19 +20,19 @@
 
         base {
             bindings = <
-           &kp Q  &kp W  &kp E     &kp R  &kp T    &kp Y      &kp U            &kp I          &kp O    &kp P
-           &kp A  &kp S  &kp D     &kp F  &kp G    &kp H      &kp J            &kp K          &kp L    &kp SEMI
-&kp LCTRL  &kp Z  &kp X  &kp C     &kp V  &kp B    &kp N      &kp M            &kp COMMA      &kp DOT  &kp FSLH  &kp APOS
-                         &kp LGUI  &mo 2  &mo 1    &kp SPACE  &kp RIGHT_SHIFT  &kp RIGHT_ALT
+            &kp Q  &kp W      &kp F      &kp P          &kp B              &kp J      &kp L      &kp U      &kp Y      &kp SEMICOLON
+            &kp A  &kp LG(R)  &kp LC(S)  &kp LS(T)      &kp G              &kp M      &kp RS(N)  &kp RC(E)  &kp RA(I)  &kp O
+&kp ESCAPE  &kp Z  &kp X      &kp C      &kp D          &kp V              &kp K      &kp H      &kp COMMA  &kp DOT    &kp FSLH       &kp DELETE
+                              &kp LGUI   &kp BACKSPACE  &kp PRINTSCREEN    &kp ENTER  &kp SPACE  &tog 1
             >;
         };
 
         nav_num {
             bindings = <
-                   &kp LA(BACKSPACE)   &kp BACKSPACE  &kp UP     &kp DELETE     &kp LA(DELETE)        &kp N5      &kp N6           &kp N7       &kp N8    &kp N9
-                   &kp LA(LEFT_ARROW)  &kp LEFT       &kp DOWN   &kp RIGHT      &kp LA(RIGHT)         &kp N0      &kp N1           &kp N2       &kp N3    &kp N4
-&kp LG(BACKSPACE)  &kp LG(UP_ARROW)    &kp LG(LEFT)   &kp ENTER  &kp LG(RIGHT)  &kp LG(DOWN_ARROW)    &kp PERIOD  &kp PLUS         &kp MINUS    &kp STAR  &kp FSLH  &kp CARET
-                                                      &trans     &trans         &trans                &kp EQUAL   &kp RIGHT_SHIFT  &kp PERCENT
+                   &kp LA(BACKSPACE)   &kp BACKSPACE  &kp UP     &kp DELETE      &trans    &trans     &kp NUMBER_7     &kp NUMBER_8  &kp NUMBER_9  &trans
+                   &kp LA(LEFT_ARROW)  &kp LEFT       &kp DOWN   &kp LEFT_SHIFT  &trans    &kp N0     &kp NUMBER_4     &kp NUMBER_5  &kp NUMBER_6  &trans
+&kp LG(BACKSPACE)  &kp LG(UP_ARROW)    &kp LG(LEFT)   &kp ENTER  &kp LG(RIGHT)   &trans    &trans     &kp N1           &kp NUMBER_2  &kp NUMBER_3  &trans  &trans
+                                                      &trans     &trans          &trans    &kp EQUAL  &kp RIGHT_SHIFT  &tog 1
             >;
         };
 
@@ -61,12 +61,5 @@
         extra3 { status = "reserved"; };
     };
 
-    conditional_layers {
-        compatible = "zmk,conditional-layers";
-
-        device {
-            if-layers = <1 2>;
-            then-layer = <3>;
-        };
-    };
+    conditional_layers { compatible = "zmk,conditional-layers"; };
 };
