@@ -20,19 +20,19 @@
 
         base {
             bindings = <
-            &kp Q  &kp W      &kp F      &kp P          &kp B              &kp J      &kp L      &kp U      &kp Y      &kp SEMICOLON
-            &kp A  &kp LG(R)  &kp LC(S)  &kp LS(T)      &kp G              &kp M      &kp RS(N)  &kp RC(E)  &kp RA(I)  &kp O
-&kp ESCAPE  &kp Z  &kp X      &kp C      &kp D          &kp V              &kp K      &kp H      &kp COMMA  &kp DOT    &kp FSLH       &kp SINGLE_QUOTE
-                              &kp LGUI   &kp BACKSPACE  &kp PRINTSCREEN    &kp ENTER  &kp SPACE  &tog 1
+            &kp Q  &kp W           &kp F               &kp P             &kp B              &kp J      &kp L              &kp U                &kp Y            &kp SEMICOLON
+            &kp A  &mt LEFT_ALT R  &mt LEFT_CONTROL S  &mt LEFT_SHIFT T  &kp G              &kp M      &mt RIGHT_SHIFT N  &mt RIGHT_CONTROL E  &mt RIGHT_ALT I  &kp O
+&kp ESCAPE  &kp Z  &kp X           &kp C               &kp D             &kp V              &kp K      &kp H              &kp COMMA            &kp DOT          &kp FSLH       &kp SINGLE_QUOTE
+                                   &kp LWIN            &kp BACKSPACE     &kp PRINTSCREEN    &kp ENTER  &kp SPACE          &tog 1
             >;
         };
 
         nav_num {
             bindings = <
-                   &kp LA(BACKSPACE)   &kp BACKSPACE  &kp UP     &kp DELETE      &trans    &trans     &kp NUMBER_7     &kp NUMBER_8  &kp NUMBER_9  &trans
-                   &kp LA(LEFT_ARROW)  &kp LEFT       &kp DOWN   &kp LEFT_SHIFT  &trans    &kp N0     &kp NUMBER_4     &kp NUMBER_5  &kp NUMBER_6  &trans
-&kp LG(BACKSPACE)  &kp LG(UP_ARROW)    &kp LG(LEFT)   &kp ENTER  &kp LG(RIGHT)   &trans    &trans     &kp N1           &kp NUMBER_2  &kp NUMBER_3  &trans  &trans
-                                                      &trans     &trans          &trans    &kp EQUAL  &kp RIGHT_SHIFT  &tog 1
+        &trans  &trans  &kp UP     &kp LEFT_ARROW  &kp RIGHT_ARROW    &trans      &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &trans
+        &trans  &trans  &kp DOWN   &kp LEFT_SHIFT  &trans             &kp N0      &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans
+&trans  &trans  &trans  &kp ENTER  &trans          &trans             &trans      &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans  &trans
+                        &kp RCMD   &kp BACKSPACE   &trans             &kp RETURN  &kp SPACE     &tog 1
             >;
         };
 
