@@ -20,19 +20,19 @@
 
         base {
             bindings = <
-            &kp Q  &kp W           &kp F               &kp P             &kp B              &kp J      &kp L              &kp U                &kp Y            &kp SEMICOLON
-            &kp A  &mt LEFT_ALT R  &mt LEFT_CONTROL S  &mt LEFT_SHIFT T  &kp G              &kp M      &mt RIGHT_SHIFT N  &mt RIGHT_CONTROL E  &mt RIGHT_ALT I  &kp O
-&kp ESCAPE  &kp Z  &kp X           &kp C               &kp D             &kp V              &kp K      &kp H              &kp COMMA            &kp DOT          &kp FSLH       &kp SINGLE_QUOTE
-                                   &kp LWIN            &kp BACKSPACE     &kp PRINTSCREEN    &kp ENTER  &kp SPACE          &tog 1
+         &kp Q  &kp W           &kp F     &kp P      &kp B              &kp J      &kp L      &kp U      &kp Y            &kp SEMICOLON
+         &kp A  &mt LEFT_ALT R  &lt 3 S   &lt 3 T    &kp G              &kp M      &lt 3 N    &lt 3 E    &mt RIGHT_ALT I  &kp O
+&kp ESC  &kp Z  &kp X           &kp C     &kp D      &kp V              &kp K      &kp H      &kp COMMA  &kp DOT          &kp FSLH       &kp SINGLE_QUOTE
+                                &kp LCMD  &kp SPACE  &kp PRINTSCREEN    &kp ENTER  &kp SPACE  &tog 1
             >;
         };
 
         nav_num {
             bindings = <
-        &trans  &trans  &kp UP     &kp LEFT_ARROW  &kp RIGHT_ARROW    &trans      &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &trans
-        &trans  &trans  &kp DOWN   &kp LEFT_SHIFT  &trans             &kp N0      &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans
-&trans  &trans  &trans  &kp ENTER  &trans          &trans             &trans      &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans  &trans
-                        &kp RCMD   &kp BACKSPACE   &trans             &kp RETURN  &kp SPACE     &tog 1
+                  &trans  &trans  &kp UP     &kp LEFT_ARROW  &kp RIGHT_ARROW    &trans      &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &trans
+                  &trans  &trans  &kp DOWN   &kp LEFT_SHIFT  &trans             &kp N0      &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans
+&kp LEFT_CONTROL  &trans  &trans  &kp ENTER  &trans          &trans             &trans      &kp N1        &kp NUMBER_2  &kp N3        &trans  &trans
+                                  &kp RCMD   &kp BACKSPACE   &trans             &kp RETURN  &kp SPACE     &tog 1
             >;
         };
 
@@ -47,10 +47,10 @@
 
         device {
             bindings = <
-       &none       &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &none             &none    &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
-       &kp K_MUTE  &kp C_VOLUME_DOWN     &kp C_VOLUME_UP       &kp C_PLAY_PAUSE  &none    &none         &none         &none         &none         &none
-&none  &none       &none                 &none                 &none             &none    &none         &none         &none         &none         &none         &bt BT_CLR
-                                         &none                 &none             &none    &none         &none         &none
+       &none   &trans  &trans            &none           &none    &trans  &trans           &trans            &trans  &trans
+       &trans  &trans  &kp LEFT_CONTROL  &kp LEFT_SHIFT  &none    &none   &kp RIGHT_SHIFT  &kp LEFT_CONTROL  &none   &none
+&none  &none   &none   &none             &none           &none    &none   &none            &none             &none   &none   &bt BT_CLR
+                       &none             &none           &none    &none   &none            &none
             >;
         };
 
